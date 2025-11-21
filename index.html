@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group 6</title>
+    <link rel="stylesheet" href="lifelabs.css">
+</head>
+<body>
+
+ 
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">GROUP 6</div>
+            <ul class="nav-links">
+                <li class="active" onclick="showHome()">HOME</li>
+                <li onclick="showPromo()">PROMOTIONAL PLAN</li>
+                <li onclick="showOutline()">OUTLINE</li>
+                <li onclick="showAbout()">ABOUT US</li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <section id="home" class="page-wrapper">
+        <div class="content">
+
+            <div class="left-box">
+                <h1 class="topic-title">Topic</h1>
+
+                <p class="left-text">
+                    Playing volleyball is more than just a fun game, it’s a way for students to stay active and healthy. 
+                    The sport helps improve strength, coordination, and fitness while also boosting focus, teamwork, and mood. 
+                    By learning from students who play volleyball, this study shows how the sport supports both physical and 
+                    mental well-being. Encouraging volleyball in schools can help students become healthier, happier, and 
+                    more active every day.
+                </p>
+            </div>
+
+            <div class="right-boxes">
+                <div class="photo-box">
+                    <img src="court.jpeg" alt="Volleyball Court">
+                </div>
+
+                <div class="photo-box">
+                    <img src="game.jpeg" alt="Volleyball Game">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="promo" class="hidden about-section">
+        <div class="about-title">Promotional Plan</div>
+
+        <p class="left-text" style="max-width:900px; margin:auto; background:#d9e8f2; padding:30px; border:7px solid #41577a; text-align:left;">
+            <strong>Our website will feature streaming podcasts where we discuss how volleyball improves students’ fitness, teamwork, and overall wellness.</strong>
+            <br><br>
+            <strong>Objective:</strong><br>
+            • Increase awareness of the benefits of volleyball for students’ physical and social health.<br>
+            • Attract students, players, and teachers to the website and podcast.<br>
+            • Encourage active engagement through comments, shares, and subscriptions.<br><br>
+
+            <strong>Target Audience:</strong><br>
+            <em>Primary:</em> Students (Grades 8-10) interested in sports, fitness, or team activities.<br>
+            <em>Secondary:</em> Teachers, coaches, school administrators, and parents.<br>
+            <em>Tertiary:</em> Sports enthusiasts and wellness advocates in local communities.<br><br>
+
+            <strong>Promotional Strategies:</strong><br>
+            • Platforms: Facebook
+        </p>
+    </section>
+
+
+<section id="outline" class="hidden about-section">
+    <div class="about-title">Outline</div>
+
+    <p class="left-text" style="max-width:900px; margin:auto; background:#d9e8f2; padding:30px; border:7px solid #41577a;">
+        <strong>Type of Stream:</strong><br>
+Our podcast will focus on the positive impacts of volleyball, highlighting how the sport benefits students physically, socially, and emotionally.<br><br>
+
+<strong>What We Want Our Stream to Be:</strong><br>
+We want our stream to be fun, interactive, and engaging, inspiring listeners and connecting them with others who share a passion for sports. It will be a place where players, fans, and beginners can learn new skills, watch game highlights, and discuss volleyball news and tips. Our goal is to make the podcast educational, motivating, and entertaining, showing that volleyball is more than just a game—it promotes teamwork, discipline, confidence, and personal growth.<br><br>
+
+<strong>What to Expect:</strong><br>
+We expect our podcast to positively influence listeners, particularly junior high school students and the wider volleyball community. Each episode will last 30 minutes to 1 hour, targeting at least 50 viewers per stream. We aim to increase appreciation for volleyball, highlighting its physical, social, and emotional benefits.
+    </p>
+</section>
+
+
+
+    <section id="about" class="about-section hidden">
+
+        <div class="about-title">Group<br>Introduction</div>
+
+        <div class="names-wrapper">
+            <div class="column">
+                <div class="name-box">Andrea Tanteo</div>
+                <div class="name-box">Rye Torres</div>
+                <div class="name-box">Mariel Samson</div>
+            </div>
+
+            <div class="column">
+                <div class="name-box">Zooey Ubalde</div>
+                <div class="name-box">Xian Villablanca</div>
+                <div class="name-box">Gwen Alcaraz</div>
+            </div>
+        </div>
+
+        <div class="name-box center-name">Chris Paul De Leon</div>
+
+    </section>
+
+<script>
+function setActive(index) {
+    const items = document.querySelectorAll(".nav-links li");
+    items.forEach(i => i.classList.remove("active"));
+    items[index].classList.add("active");
+}
+
+function showHome() {
+    document.getElementById("home").style.display = "flex";
+    document.getElementById("promo").style.display = "none";
+    document.getElementById("outline").style.display = "none";
+    document.getElementById("about").style.display = "none";
+    setActive(0);
+}
+
+function showPromo() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("promo").style.display = "block";
+    document.getElementById("outline").style.display = "none";
+    document.getElementById("about").style.display = "none";
+    setActive(1);
+}
+
+function showOutline() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("promo").style.display = "none";
+    document.getElementById("outline").style.display = "block";
+    document.getElementById("about").style.display = "none";
+    setActive(2);
+}
+
+function showAbout() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("promo").style.display = "none";
+    document.getElementById("outline").style.display = "none";
+    document.getElementById("about").style.display = "block";
+    setActive(3);
+}
+</script>
+
+
+</body>
+</html>
